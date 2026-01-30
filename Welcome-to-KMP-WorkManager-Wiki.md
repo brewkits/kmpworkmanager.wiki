@@ -1,5 +1,3 @@
-# Welcome to KMP WorkManager Wiki
-
 **KMP WorkManager** is a production-ready, fault-tolerant library for managing background tasks in Kotlin Multiplatform Mobile (Android & iOS).
 
 It bridges the gap between Android's robust **WorkManager** and iOS's opportunistic **BGTaskScheduler**, providing a unified API that handles the complexity of cross-platform background execution so you don't have to.
